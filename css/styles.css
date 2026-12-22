@@ -12,16 +12,16 @@
 
 :root {
   /* Brand palette */
-  --yellow: #F1D44F;
+  --yellow: #FFDD00;
   --yellow-soft: #FFF6C9;
 
-  --red: #D94B47;
+  --red: #DA1F3D;
   --red-soft: #FBE5E3;
 
-  --green: #4AA86F;
+  --green: #21A567;
   --green-soft: #E3F3E9;
 
-  --blue: #4E87C6;
+  --blue: #144E8C;
   --blue-soft: #E6F0FA;
 
   /* Neutrals */
@@ -728,7 +728,7 @@ a,
 }
 
 .yellow-label {
-  color: #B39200;
+  color: var(--yellow);
 }
 
 .red-label {
@@ -4329,16 +4329,16 @@ a,
 
 :root {
   /* Brand palette */
-  --yellow: #F1D44F;
+  --yellow: #FFDD00;
   --yellow-soft: #FFF6C9;
 
-  --red: #D94B47;
+  --red: #DA1F3D;
   --red-soft: #FBE5E3;
 
-  --green: #4AA86F;
+  --green: #21A567;
   --green-soft: #E3F3E9;
 
-  --blue: #4E87C6;
+  --blue: #144E8C;
   --blue-soft: #E6F0FA;
 
   /* Neutrals */
